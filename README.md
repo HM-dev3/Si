@@ -10,6 +10,16 @@
 
 ---
 
+<p align="center">
+  <a href="https://buymeacoffee.com/Lite.Wallpaper">
+    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20this%20project-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black&labelColor=0b0b0b" alt="Buy Me a Coffee" height="48" />
+  </a>
+  <br />
+  <sub>Free and open source. If this project helps you, a coffee keeps it growing. Thank you!</sub>
+</p>
+
+---
+
 ## What is Si?
 
 **Si** is a native Android AI agent built for speed, real-time voice interaction, and safe device automation. Instead of trapping AI inside a text box, Si combines a volumetric OLED Liquid-Glass orb UI, a Rust-powered realtime audio & wireless ADB core, and a 33-tool execution engine that bridges **Native Android APIs**, **Accessibility UI automation**, **Wireless ADB**, and **Termux**.
@@ -39,3 +49,17 @@
 
 - **Android App:** Kotlin, Jetpack Compose (Material 3), AGSL Shaders, Room, Google ML Kit OCR, OkHttp
 - **Native Core (`si-core`):** Rust + UniFFI (`rusqlite` FTS5, `libadb` TLS/SPAKE2 wireless debugging, realtime audio DSP)
+
+---
+
+## Support the Project
+
+This project is free and open source, built and maintained independently. If it saves you time or you simply enjoy it, you can support its development with a coffee. Every contribution, big or small, directly funds new features, testing and maintenance.
+
+<p align="center">
+  <a href="https://buymeacoffee.com/Lite.Wallpaper">
+    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20this%20project-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black&labelColor=0b0b0b" alt="Buy Me a Coffee" height="52" />
+  </a>
+</p>
+
+**Thank you very much to everyone who supports this work, shares it, reports issues or leaves a star. You make it possible.**
